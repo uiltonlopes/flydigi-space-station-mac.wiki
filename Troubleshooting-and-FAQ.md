@@ -2,6 +2,8 @@
 
 **The device card says "waiting for the controller".** The charging base's receiver is connected but the pad is off. Press Home on the controller; it appears by itself.
 
+**Nothing is found while Steam is running.** Steam takes exclusive ownership of some controllers over USB (seen on the Vader 5 Pro). Quit Steam and reconnect the pad.
+
 **Battery shows 0 % right after turning the controller on.** The receiver reports 0 for a few seconds after power-on; the app re-reads it automatically.
 
 **"Helper not installed" or the helper never appears.** Open *System Settings → General → Login Items & Extensions* and allow **SpaceStationHelper**. In the app, *Settings → Privileged helper → Install helper* opens that screen for you.
